@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- componentalias.cpp -->
+  <title>ComponentAlias Class | Qt Installer Framework Manual</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt Installer Framework Manual</a></li>
+<li>ComponentAlias</li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3><a name="toc">Contents</a></h3>
+<ul>
+<li class="level1"><a href="#public-types">Public Types</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#static-public-members">Static Public Members</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">ComponentAlias Class</h1>
+<span class="small-subtitle">(<a href="qinstaller-componentalias.html">QInstaller::ComponentAlias</a>)<br/></span>
+<!-- $$$ComponentAlias-brief -->
+<p>The <a href="qinstaller-componentalias.html">ComponentAlias</a> class represents an alias for single or multiple components. <a href="#details">More...</a></p>
+<!-- @@@ComponentAlias -->
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign">  <span class="preprocessor">#include &lt;ComponentAlias&gt;</span>
+</td></tr></table></div><ul>
+<li><a href="qinstaller-componentalias-members.html">List of all members, including inherited members</a></li>
+</ul>
+<a name="public-types"></a>
+<h2 id="public-types">Public Types</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> enum </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#UnstableError-enum">UnstableError</a></b> { ReferenceToUnstable, MissingComponent, UnselectableComponent, MissingAlias, ComponentNameConfict }</td></tr>
+</table></div>
+<a name="public-functions"></a>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#ComponentAlias">ComponentAlias</a></b>(QInstaller::PackageManagerCore *<i>core</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> virtual </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#dtor.ComponentAlias">~ComponentAlias</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QList&lt;QInstaller::ComponentAlias *&gt; </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#aliases">aliases</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QList&lt;QInstaller::Component *&gt; </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#components">components</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#description">description</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#displayName">displayName</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#isSelected">isSelected</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#isUnstable">isUnstable</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#isVirtual">isVirtual</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QStringList </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#keys">keys</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#name">name</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#setSelected">setSelected</a></b>(bool <i>selected</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#setUnstable">setUnstable</a></b>(QInstaller::ComponentAlias::UnstableError <i>error</i>, const QString &amp;<i>message</i> = QString())</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#setValue">setValue</a></b>(const QString &amp;<i>key</i>, const QString &amp;<i>value</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#value">value</a></b>(const QString &amp;<i>key</i>, const QString &amp;<i>defaultValue</i> = QString()) const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#version">version</a></b>() const</td></tr>
+</table></div>
+<a name="static-public-members"></a>
+<h2 id="static-public-members">Static Public Members</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> const QMetaObject </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-componentalias.html#staticMetaObject-var">staticMetaObject</a></b></td></tr>
+</table></div>
+<a name="details"></a>
+<!-- $$$ComponentAlias-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>The <a href="qinstaller-componentalias.html">ComponentAlias</a> class represents an alias for single or multiple components.</p>
+</div>
+<!-- @@@ComponentAlias -->
+<div class="types">
+<h2>Member Type Documentation</h2>
+<!-- $$$UnstableError$$$ReferenceToUnstable$$$MissingComponent$$$UnselectableComponent$$$MissingAlias$$$ComponentNameConfict -->
+<h3 class="fn" id="UnstableError-enum"><a name="UnstableError-enum"></a>enum ComponentAlias::<span class="name">UnstableError</span></h3>
+<p>This enum type holds the possible reasons for marking an alias unstable:</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tblval">Value</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code>QInstaller::ComponentAlias::ReferenceToUnstable</code></td><td class="topAlign tblval"><code>0</code></td><td class="topAlign">Alias requires another alias that is marked unstable.</td></tr>
+<tr><td class="topAlign"><code>QInstaller::ComponentAlias::MissingComponent</code></td><td class="topAlign tblval"><code>1</code></td><td class="topAlign">Alias requires a component that is missing.</td></tr>
+<tr><td class="topAlign"><code>QInstaller::ComponentAlias::UnselectableComponent</code></td><td class="topAlign tblval"><code>2</code></td><td class="topAlign">Alias requires a component that cannot be selected.</td></tr>
+<tr><td class="topAlign"><code>QInstaller::ComponentAlias::MissingAlias</code></td><td class="topAlign tblval"><code>3</code></td><td class="topAlign">Alias requires another alias that is missing.</td></tr>
+<tr><td class="topAlign"><code>QInstaller::ComponentAlias::ComponentNameConfict</code></td><td class="topAlign tblval"><code>4</code></td><td class="topAlign">Alias has a name that conflicts with a name of a component</td></tr>
+</table></div>
+<!-- @@@UnstableError -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$ComponentAlias[overload1]$$$ComponentAliasQInstaller::PackageManagerCore* -->
+<h3 class="fn" id="ComponentAlias"><a name="ComponentAlias"></a>ComponentAlias::<span class="name">ComponentAlias</span>(<span class="type">QInstaller::PackageManagerCore</span> *<i>core</i>)</h3>
+<p>Default constructs an instance of ComponentAlias.</p><!-- @@@ComponentAlias -->
+<!-- $$$~ComponentAlias[overload1]$$$~ComponentAlias -->
+<h3 class="fn" id="dtor.ComponentAlias"><a name="dtor.ComponentAlias"></a><code>[virtual] </code>ComponentAlias::<span class="name">~ComponentAlias</span>()</h3>
+<p>Destroys the instance of ComponentAlias. The destructor is virtual.</p><!-- @@@~ComponentAlias -->
+<!-- $$$aliases[overload1]$$$aliases -->
+<h3 class="fn" id="aliases"><a name="aliases"></a><span class="type">QList</span>&lt;<span class="type"><a href="qinstaller-componentalias.html">QInstaller::ComponentAlias</a></span> *&gt; ComponentAlias::<span class="name">aliases</span>()</h3>
+<!-- @@@aliases -->
+<!-- $$$components[overload1]$$$components -->
+<h3 class="fn" id="components"><a name="components"></a><span class="type">QList</span>&lt;<span class="type">QInstaller::Component</span> *&gt; ComponentAlias::<span class="name">components</span>()</h3>
+<!-- @@@components -->
+<!-- $$$description[overload1]$$$description -->
+<h3 class="fn" id="description"><a name="description"></a><span class="type">QString</span> ComponentAlias::<span class="name">description</span>() const</h3>
+<!-- @@@description -->
+<!-- $$$displayName[overload1]$$$displayName -->
+<h3 class="fn" id="displayName"><a name="displayName"></a><span class="type">QString</span> ComponentAlias::<span class="name">displayName</span>() const</h3>
+<!-- @@@displayName -->
+<!-- $$$isSelected[overload1]$$$isSelected -->
+<h3 class="fn" id="isSelected"><a name="isSelected"></a><span class="type">bool</span> ComponentAlias::<span class="name">isSelected</span>() const</h3>
+<!-- @@@isSelected -->
+<!-- $$$isUnstable[overload1]$$$isUnstable -->
+<h3 class="fn" id="isUnstable"><a name="isUnstable"></a><span class="type">bool</span> ComponentAlias::<span class="name">isUnstable</span>() const</h3>
+<!-- @@@isUnstable -->
+<!-- $$$isVirtual[overload1]$$$isVirtual -->
+<h3 class="fn" id="isVirtual"><a name="isVirtual"></a><span class="type">bool</span> ComponentAlias::<span class="name">isVirtual</span>() const</h3>
+<!-- @@@isVirtual -->
+<!-- $$$keys[overload1]$$$keys -->
+<h3 class="fn" id="keys"><a name="keys"></a><span class="type">QStringList</span> ComponentAlias::<span class="name">keys</span>() const</h3>
+<!-- @@@keys -->
+<!-- $$$name[overload1]$$$name -->
+<h3 class="fn" id="name"><a name="name"></a><span class="type">QString</span> ComponentAlias::<span class="name">name</span>() const</h3>
+<!-- @@@name -->
+<!-- $$$setSelected[overload1]$$$setSelectedbool -->
+<h3 class="fn" id="setSelected"><a name="setSelected"></a><span class="type">void</span> ComponentAlias::<span class="name">setSelected</span>(<span class="type">bool</span> <i>selected</i>)</h3>
+<p><b>See also </b><a href="qinstaller-componentalias.html#isSelected">isSelected</a>().</p>
+<!-- @@@setSelected -->
+<!-- $$$setUnstable[overload1]$$$setUnstableQInstaller::ComponentAlias::UnstableErrorconstQString& -->
+<h3 class="fn" id="setUnstable"><a name="setUnstable"></a><span class="type">void</span> ComponentAlias::<span class="name">setUnstable</span>(<span class="type"><a href="qinstaller-componentalias.html#UnstableError-enum">QInstaller::ComponentAlias::UnstableError</a></span> <i>error</i>, const <span class="type">QString</span> &amp;<i>message</i> = QString())</h3>
+<p><b>See also </b><a href="qinstaller-componentalias.html#isUnstable">isUnstable</a>().</p>
+<!-- @@@setUnstable -->
+<!-- $$$setValue[overload1]$$$setValueconstQString&constQString& -->
+<h3 class="fn" id="setValue"><a name="setValue"></a><span class="type">void</span> ComponentAlias::<span class="name">setValue</span>(const <span class="type">QString</span> &amp;<i>key</i>, const <span class="type">QString</span> &amp;<i>value</i>)</h3>
+<p><b>See also </b><a href="qinstaller-componentalias.html#value">value</a>().</p>
+<!-- @@@setValue -->
+<!-- $$$value[overload1]$$$valueconstQString&constQString& -->
+<h3 class="fn" id="value"><a name="value"></a><span class="type">QString</span> ComponentAlias::<span class="name">value</span>(const <span class="type">QString</span> &amp;<i>key</i>, const <span class="type">QString</span> &amp;<i>defaultValue</i> = QString()) const</h3>
+<p><b>See also </b><a href="qinstaller-componentalias.html#setValue">setValue</a>().</p>
+<!-- @@@value -->
+<!-- $$$version[overload1]$$$version -->
+<h3 class="fn" id="version"><a name="version"></a><span class="type">QString</span> ComponentAlias::<span class="name">version</span>() const</h3>
+<!-- @@@version -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <acronym title="Copyright">&copy;</acronym> 2023 The Qt Company Ltd.
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the Free Software Foundation.<br/>    Qt and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of The Qt Company Ltd. in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- componentalias.cpp -->
+  <title>AliasFinder Class | Qt Installer Framework Manual</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt Installer Framework Manual</a></li>
+<li>AliasFinder</li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3><a name="toc">Contents</a></h3>
+<ul>
+<li class="level1"><a href="#public-types">Public Types</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">AliasFinder Class</h1>
+<span class="small-subtitle">(<a href="qinstaller-aliasfinder.html">QInstaller::AliasFinder</a>)<br/></span>
+<!-- $$$AliasFinder-brief -->
+<p>Creates component alias objects from parsed alias source files, based on version and source priorities. <a href="#details">More...</a></p>
+<!-- @@@AliasFinder -->
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign">  <span class="preprocessor">#include &lt;AliasFinder&gt;</span>
+</td></tr></table></div><ul>
+<li><a href="qinstaller-aliasfinder-members.html">List of all members, including inherited members</a></li>
+</ul>
+<a name="public-types"></a>
+<h2 id="public-types">Public Types</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> typedef </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#AliasData-typedef">AliasData</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> typedef </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#AliasDataHash-typedef">AliasDataHash</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> enum </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#Resolution-enum">Resolution</a></b> { AddNew, KeepExisting, RemoveExisting }</td></tr>
+</table></div>
+<a name="public-functions"></a>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#AliasFinder">AliasFinder</a></b>(QInstaller::PackageManagerCore *<i>core</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#dtor.AliasFinder">~AliasFinder</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QList&lt;QInstaller::ComponentAlias *&gt; </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#aliases">aliases</a></b>() const</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> bool </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#run">run</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> void </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliasfinder.html#setAliasSources">setAliasSources</a></b>(const QSet&lt;QInstaller::AliasSource&gt; &amp;<i>sources</i>)</td></tr>
+</table></div>
+<a name="details"></a>
+<!-- $$$AliasFinder-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>Creates component alias objects from parsed alias source files, based on version and source priorities.</p>
+</div>
+<!-- @@@AliasFinder -->
+<div class="types">
+<h2>Member Type Documentation</h2>
+<!-- $$$AliasData -->
+<h3 class="fn" id="AliasData-typedef"><a name="AliasData-typedef"></a>typedef AliasFinder::<span class="name">AliasData</span></h3>
+<!-- @@@AliasData -->
+<!-- $$$AliasDataHash -->
+<h3 class="fn" id="AliasDataHash-typedef"><a name="AliasDataHash-typedef"></a>typedef AliasFinder::<span class="name">AliasDataHash</span></h3>
+<!-- @@@AliasDataHash -->
+<!-- $$$Resolution$$$AddNew$$$KeepExisting$$$RemoveExisting -->
+<h3 class="fn" id="Resolution-enum"><a name="Resolution-enum"></a>enum AliasFinder::<span class="name">Resolution</span></h3>
+<!-- @@@Resolution -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$AliasFinder[overload1]$$$AliasFinderQInstaller::PackageManagerCore* -->
+<h3 class="fn" id="AliasFinder"><a name="AliasFinder"></a>AliasFinder::<span class="name">AliasFinder</span>(<span class="type">QInstaller::PackageManagerCore</span> *<i>core</i>)</h3>
+<p>Default constructs an instance of AliasFinder.</p><!-- @@@AliasFinder -->
+<!-- $$$~AliasFinder[overload1]$$$~AliasFinder -->
+<h3 class="fn" id="dtor.AliasFinder"><a name="dtor.AliasFinder"></a>AliasFinder::<span class="name">~AliasFinder</span>()</h3>
+<p>Destroys the instance of AliasFinder.</p><!-- @@@~AliasFinder -->
+<!-- $$$aliases[overload1]$$$aliases -->
+<h3 class="fn" id="aliases"><a name="aliases"></a><span class="type">QList</span>&lt;<span class="type"><a href="qinstaller-componentalias.html">QInstaller::ComponentAlias</a></span> *&gt; AliasFinder::<span class="name">aliases</span>() const</h3>
+<!-- @@@aliases -->
+<!-- $$$run[overload1]$$$run -->
+<h3 class="fn" id="run"><a name="run"></a><span class="type">bool</span> AliasFinder::<span class="name">run</span>()</h3>
+<!-- @@@run -->
+<!-- $$$setAliasSources[overload1]$$$setAliasSourcesconstQSet<QInstaller::AliasSource>& -->
+<h3 class="fn" id="setAliasSources"><a name="setAliasSources"></a><span class="type">void</span> AliasFinder::<span class="name">setAliasSources</span>(const <span class="type">QSet</span>&lt;<span class="type"><a href="qinstaller-aliassource.html">QInstaller::AliasSource</a></span>&gt; &amp;<i>sources</i>)</h3>
+<!-- @@@setAliasSources -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <acronym title="Copyright">&copy;</acronym> 2023 The Qt Company Ltd.
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the Free Software Foundation.<br/>    Qt and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of The Qt Company Ltd. in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>

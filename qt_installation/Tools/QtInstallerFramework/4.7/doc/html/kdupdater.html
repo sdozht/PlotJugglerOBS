@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- genericfactory.cpp -->
+  <title>KDUpdater Namespace | Qt Installer Framework Manual</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt Installer Framework Manual</a></li>
+<li>KDUpdater Namespace</li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3><a name="toc">Contents</a></h3>
+<ul>
+<li class="level1"><a href="#classes">Classes</a></li>
+<li class="level1"><a href="#types">Types</a></li>
+<li class="level1"><a href="#functions">Functions</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">KDUpdater Namespace</h1>
+<!-- $$$KDUpdater-brief -->
+<p>The <a href="kdupdater.html">KDUpdater</a> classes provide functions to automatically detect updates to applications, to retrieve them from external repositories, and to install them. <a href="#details">More...</a></p>
+<!-- @@@KDUpdater -->
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign">  <span class="preprocessor">#include &lt;KDUpdater&gt;</span>
+</td></tr></table></div><ul>
+</ul>
+<a name="classes"></a>
+<h2 id="classes">Classes</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-environment.html">Environment</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-filedownloader.html">FileDownloader</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-filedownloaderfactory.html">FileDownloaderFactory</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-filedownloaderproxyfactory.html">FileDownloaderProxyFactory</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-httpdownloader.html">HttpDownloader</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-localfiledownloader.html">LocalFileDownloader</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-lockfile.html">LockFile</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-processinfo.html">ProcessInfo</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-resourcefiledownloader.html">ResourceFileDownloader</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-task.html">Task</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-updateoperationfactory.html">UpdateOperationFactory</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> class </td><td class="memItemRight bottomAlign"><b><a href="kdupdater-volumeinfo.html">VolumeInfo</a></b></td></tr>
+</table></div>
+<a name="types"></a>
+<h2 id="types">Types</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> enum </td><td class="memItemRight bottomAlign"><b><a href="kdupdater.html#Error-enum">Error</a></b> { ENoError, ECannotStartTask, ECannotPauseTask, ECannotResumeTask, ECannotStopTask, EUnknown }</td></tr>
+</table></div>
+<a name="functions"></a>
+<h2 id="functions">Functions</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="kdupdater.html#compareVersion">compareVersion</a></b>(const QString &amp;<i>v1</i>, const QString &amp;<i>v2</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> quint64 </td><td class="memItemRight bottomAlign"><b><a href="kdupdater.html#installedMemory">installedMemory</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QList&lt;KDUpdater::VolumeInfo&gt; </td><td class="memItemRight bottomAlign"><b><a href="kdupdater.html#mountedVolumes">mountedVolumes</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QList&lt;KDUpdater::ProcessInfo&gt; </td><td class="memItemRight bottomAlign"><b><a href="kdupdater.html#runningProcesses">runningProcesses</a></b>()</td></tr>
+</table></div>
+<a name="details"></a>
+<!-- $$$KDUpdater-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>The <a href="kdupdater.html">KDUpdater</a> classes provide functions to automatically detect updates to applications, to retrieve them from external repositories, and to install them.</p>
+<p><a href="kdupdater.html">KDUpdater</a> classes are a fork of KDAB's general <a href="http://docs.kdab.com/kdtools/2.2.2/group__kdupdater.html">KDUpdater module</a>.</p>
+</div>
+<!-- @@@KDUpdater -->
+<div class="classes">
+<h2>Classes</h2>
+<h3> class <a href="kdupdater-environment.html">Environment</a></h3><h3> class <a href="kdupdater-filedownloader.html">FileDownloader</a></h3><!-- $$$FileDownloader-brief -->
+<p>The <a href="kdupdater-filedownloader.html">FileDownloader</a> class is the base class for file downloaders used in <a href="kdupdater.html">KDUpdater</a>. <a href="kdupdater-filedownloader.html#details">More...</a></p>
+<!-- @@@FileDownloader -->
+<h3> class <a href="kdupdater-filedownloaderfactory.html">FileDownloaderFactory</a></h3><!-- $$$FileDownloaderFactory-brief -->
+<p>The <a href="kdupdater-filedownloaderfactory.html">FileDownloaderFactory</a> class acts as a factory for <a href="kdupdater-filedownloader.html">KDUpdater::FileDownloader</a>. <a href="kdupdater-filedownloaderfactory.html#details">More...</a></p>
+<!-- @@@FileDownloaderFactory -->
+<h3> class <a href="kdupdater-filedownloaderproxyfactory.html">FileDownloaderProxyFactory</a></h3><!-- $$$FileDownloaderProxyFactory-brief -->
+<p>The <a href="kdupdater-filedownloaderproxyfactory.html">FileDownloaderProxyFactory</a> class provides fine-grained proxy selection. <a href="kdupdater-filedownloaderproxyfactory.html#details">More...</a></p>
+<!-- @@@FileDownloaderProxyFactory -->
+<h3> class <a href="kdupdater-httpdownloader.html">HttpDownloader</a></h3><!-- $$$HttpDownloader-brief -->
+<p>The <a href="kdupdater-httpdownloader.html">HttpDownloader</a> class is used to download files over FTP, HTTP, or HTTPS. <a href="kdupdater-httpdownloader.html#details">More...</a></p>
+<!-- @@@HttpDownloader -->
+<h3> class <a href="kdupdater-localfiledownloader.html">LocalFileDownloader</a></h3><!-- $$$LocalFileDownloader-brief -->
+<p>The <a href="kdupdater-localfiledownloader.html">LocalFileDownloader</a> class is used to copy files from the local file system. <a href="kdupdater-localfiledownloader.html#details">More...</a></p>
+<!-- @@@LocalFileDownloader -->
+<h3> class <a href="kdupdater-lockfile.html">LockFile</a></h3><h3> class <a href="kdupdater-processinfo.html">ProcessInfo</a></h3><h3> class <a href="kdupdater-resourcefiledownloader.html">ResourceFileDownloader</a></h3><!-- $$$ResourceFileDownloader-brief -->
+<p>The <a href="kdupdater-resourcefiledownloader.html">ResourceFileDownloader</a> class can be used to download resource files. <a href="kdupdater-resourcefiledownloader.html#details">More...</a></p>
+<!-- @@@ResourceFileDownloader -->
+<h3> class <a href="kdupdater-task.html">Task</a></h3><!-- $$$Task-brief -->
+<p>The Task class is the base class for all tasks in <a href="kdupdater.html">KDUpdater</a>. <a href="kdupdater-task.html#details">More...</a></p>
+<!-- @@@Task -->
+<h3> class <a href="kdupdater-updateoperationfactory.html">UpdateOperationFactory</a></h3><!-- $$$UpdateOperationFactory-brief -->
+<p>The <a href="kdupdater-updateoperationfactory.html">UpdateOperationFactory</a> class is used to create update operations based on their name. <a href="kdupdater-updateoperationfactory.html#details">More...</a></p>
+<!-- @@@UpdateOperationFactory -->
+<h3> class <a href="kdupdater-volumeinfo.html">VolumeInfo</a></h3></div>
+<div class="types">
+<h2>Type Documentation</h2>
+<!-- $$$Error$$$ENoError$$$ECannotStartTask$$$ECannotPauseTask$$$ECannotResumeTask$$$ECannotStopTask$$$EUnknown -->
+<h3 class="fn" id="Error-enum"><a name="Error-enum"></a>enum KDUpdater::<span class="name">Error</span></h3>
+<div class="table"><table class="valuelist"><tr><th class="tblConst">Constant</th><th class="tblVal">Value</th></tr>
+<tr><td class="topAlign"><code>KDUpdater::ENoError</code></td><td class="topAlign tblval"><code>0</code></td></tr>
+<tr><td class="topAlign"><code>KDUpdater::ECannotStartTask</code></td><td class="topAlign tblval"><code>1</code></td></tr>
+<tr><td class="topAlign"><code>KDUpdater::ECannotPauseTask</code></td><td class="topAlign tblval"><code>2</code></td></tr>
+<tr><td class="topAlign"><code>KDUpdater::ECannotResumeTask</code></td><td class="topAlign tblval"><code>3</code></td></tr>
+<tr><td class="topAlign"><code>KDUpdater::ECannotStopTask</code></td><td class="topAlign tblval"><code>4</code></td></tr>
+<tr><td class="topAlign"><code>KDUpdater::EUnknown</code></td><td class="topAlign tblval"><code>5</code></td></tr>
+</table></div>
+<!-- @@@Error -->
+</div>
+<div class="func">
+<h2>Function Documentation</h2>
+<!-- $$$compareVersion[overload1]$$$compareVersionconstQString&constQString& -->
+<h3 class="fn" id="compareVersion"><a name="compareVersion"></a><span class="type">int</span> KDUpdater::<span class="name">compareVersion</span>(const <span class="type">QString</span> &amp;<i>v1</i>, const <span class="type">QString</span> &amp;<i>v2</i>)</h3>
+<!-- @@@compareVersion -->
+<!-- $$$installedMemory[overload1]$$$installedMemory -->
+<h3 class="fn" id="installedMemory"><a name="installedMemory"></a><span class="type">quint64</span> KDUpdater::<span class="name">installedMemory</span>()</h3>
+<p>Returns the amount of memory installed on a system.</p>
+<!-- @@@installedMemory -->
+<!-- $$$mountedVolumes[overload1]$$$mountedVolumes -->
+<h3 class="fn" id="mountedVolumes"><a name="mountedVolumes"></a><span class="type">QList</span>&lt;<span class="type"><a href="kdupdater-volumeinfo.html">KDUpdater::VolumeInfo</a></span>&gt; KDUpdater::<span class="name">mountedVolumes</span>()</h3>
+<p>Returns currently mounted volumes as list of the <code>VolumeInfo</code> objects.</p>
+<!-- @@@mountedVolumes -->
+<!-- $$$runningProcesses[overload1]$$$runningProcesses -->
+<h3 class="fn" id="runningProcesses"><a name="runningProcesses"></a><span class="type">QList</span>&lt;<span class="type"><a href="kdupdater-processinfo.html">KDUpdater::ProcessInfo</a></span>&gt; KDUpdater::<span class="name">runningProcesses</span>()</h3>
+<p>Returns a list of currently running processes.</p>
+<!-- @@@runningProcesses -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <acronym title="Copyright">&copy;</acronym> 2023 The Qt Company Ltd.
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the Free Software Foundation.<br/>    Qt and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of The Qt Company Ltd. in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>

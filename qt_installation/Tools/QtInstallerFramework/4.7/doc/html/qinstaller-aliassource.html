@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- componentalias.cpp -->
+  <title>AliasSource Class | Qt Installer Framework Manual</title>
+  <link rel="stylesheet" type="text/css" href="style/offline-simple.css" />
+  <script type="text/javascript">
+    document.getElementsByTagName("link").item(0).setAttribute("href", "style/offline.css");
+    // loading style sheet breaks anchors that were jumped to before
+    // so force jumping to anchor again
+    setTimeout(function() {
+        var anchor = location.hash;
+        // need to jump to different anchor first (e.g. none)
+        location.hash = "#";
+        setTimeout(function() {
+            location.hash = anchor;
+        }, 0);
+    }, 0);
+  </script>
+</head>
+<body>
+<div class="header" id="qtdocheader">
+    <div class="main">
+    <div class="main-rounded">
+        <div class="navigationbar">
+        <ul>
+<li><a href="index.html">Qt Installer Framework Manual</a></li>
+<li>AliasSource</li>
+    </ul>
+    </div>
+</div>
+<div class="content">
+<div class="line">
+<div class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3><a name="toc">Contents</a></h3>
+<ul>
+<li class="level1"><a href="#public-types">Public Types</a></li>
+<li class="level1"><a href="#public-functions">Public Functions</a></li>
+<li class="level1"><a href="#public-variables">Public Variables</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title">AliasSource Class</h1>
+<span class="small-subtitle">(<a href="qinstaller-aliassource.html">QInstaller::AliasSource</a>)<br/></span>
+<!-- $$$AliasSource-brief -->
+<p>Describes a source for alias declarations. <a href="#details">More...</a></p>
+<!-- @@@AliasSource -->
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> Header:</td><td class="memItemRight bottomAlign">  <span class="preprocessor">#include &lt;AliasSource&gt;</span>
+</td></tr></table></div><ul>
+<li><a href="qinstaller-aliassource-members.html">List of all members, including inherited members</a></li>
+</ul>
+<a name="public-types"></a>
+<h2 id="public-types">Public Types</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> enum </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#SourceFileFormat-enum">SourceFileFormat</a></b> { Unknown, Xml, Json }</td></tr>
+</table></div>
+<a name="public-functions"></a>
+<h2 id="public-functions">Public Functions</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#AliasSource">AliasSource</a></b>()</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#AliasSource-1">AliasSource</a></b>(QInstaller::AliasSource::SourceFileFormat <i>aFormat</i>, const QString &amp;<i>aFilename</i>, int <i>aPriority</i>)</td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#AliasSource-2">AliasSource</a></b>(const QInstaller::AliasSource &amp;<i>other</i>)</td></tr>
+</table></div>
+<a name="public-variables"></a>
+<h2 id="public-variables">Public Variables</h2>
+<div class="table"><table class="alignedsummary">
+<tr><td class="memItemLeft rightAlign topAlign"> QString </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#filename-var">filename</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> QInstaller::AliasSource::SourceFileFormat </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#format-var">format</a></b></td></tr>
+<tr><td class="memItemLeft rightAlign topAlign"> int </td><td class="memItemRight bottomAlign"><b><a href="qinstaller-aliassource.html#priority-var">priority</a></b></td></tr>
+</table></div>
+<a name="details"></a>
+<!-- $$$AliasSource-description -->
+<div class="descr">
+<h2 id="details">Detailed Description</h2>
+<p>Describes a source for alias declarations.</p>
+</div>
+<!-- @@@AliasSource -->
+<div class="types">
+<h2>Member Type Documentation</h2>
+<!-- $$$SourceFileFormat$$$Unknown$$$Xml$$$Json -->
+<h3 class="fn" id="SourceFileFormat-enum"><a name="SourceFileFormat-enum"></a>enum AliasSource::<span class="name">SourceFileFormat</span></h3>
+<p>This enum type holds the possible file formats for alias source:</p>
+<div class="table"><table class="valuelist"><tr valign="top" class="odd"><th class="tblConst">Constant</th><th class="tblval">Value</th><th class="tbldscr">Description</th></tr>
+<tr><td class="topAlign"><code>QInstaller::AliasSource::Unknown</code></td><td class="topAlign tblval"><code>-1</code></td><td class="topAlign">Invalid or unknown file format.</td></tr>
+<tr><td class="topAlign"><code>QInstaller::AliasSource::Xml</code></td><td class="topAlign tblval"><code>0</code></td><td class="topAlign">XML file format.</td></tr>
+<tr><td class="topAlign"><code>QInstaller::AliasSource::Json</code></td><td class="topAlign tblval"><code>1</code></td><td class="topAlign">JSON file format.</td></tr>
+</table></div>
+<!-- @@@SourceFileFormat -->
+</div>
+<div class="func">
+<h2>Member Function Documentation</h2>
+<!-- $$$AliasSource[overload1]$$$AliasSource -->
+<h3 class="fn" id="AliasSource"><a name="AliasSource"></a>AliasSource::<span class="name">AliasSource</span>()</h3>
+<p>Default constructs an instance of AliasSource.</p><!-- @@@AliasSource -->
+<!-- $$$AliasSource$$$AliasSourceQInstaller::AliasSource::SourceFileFormatconstQString&int -->
+<h3 class="fn" id="AliasSource-1"><a name="AliasSource-1"></a>AliasSource::<span class="name">AliasSource</span>(<span class="type"><a href="qinstaller-aliassource.html#SourceFileFormat-enum">QInstaller::AliasSource::SourceFileFormat</a></span> <i>aFormat</i>, const <span class="type">QString</span> &amp;<i>aFilename</i>, <span class="type">int</span> <i>aPriority</i>)</h3>
+<p>Default constructs an instance of AliasSource.</p><!-- @@@AliasSource -->
+<!-- $$$AliasSource$$$AliasSourceconstQInstaller::AliasSource& -->
+<h3 class="fn" id="AliasSource-2"><a name="AliasSource-2"></a>AliasSource::<span class="name">AliasSource</span>(const <span class="type"><a href="qinstaller-aliassource.html">QInstaller::AliasSource</a></span> &amp;<i>other</i>)</h3>
+<p>Default constructs an instance of AliasSource.</p><!-- @@@AliasSource -->
+</div>
+        </div>
+       </div>
+   </div>
+   </div>
+</div>
+<div class="footer">
+   <p>
+   <acronym title="Copyright">&copy;</acronym> 2023 The Qt Company Ltd.
+   Documentation contributions included herein are the copyrights of
+   their respective owners.<br/>    The documentation provided herein is licensed under the terms of the    <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation    License version 1.3</a> as published by the Free Software Foundation.<br/>    Qt and respective logos are <a href="https://doc.qt.io/qt/trademarks.html">    trademarks</a> of The Qt Company Ltd. in Finland and/or other countries
+   worldwide. All other trademarks are property of their respective owners. </p>
+</div>
+</body>
+</html>
